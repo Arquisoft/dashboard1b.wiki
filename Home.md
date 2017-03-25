@@ -7,4 +7,4 @@ Datos servidores
 
 ## Actas
 
-* [Acta de 25 de Marzo de 2017] (https://github.com/Arquisoft/dashboard1b/wiki/Acta-25-de-Marzo)
+* [Acta de 25 de Marzo de 2017](https://github.com/Arquisoft/dashboard1b/wiki/Acta-25-de-Marzo)
