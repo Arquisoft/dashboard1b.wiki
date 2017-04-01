@@ -1,5 +1,5 @@
 CREATE TABLE ciudadano(
-	idCiudadano bigint PRIMARY KEY NOT NULL,
+	id bigint PRIMARY KEY NOT NULL,
 	nombre VARCHAR(80),
 	apellidos VARCHAR(80),
 	email VARCHAR(80),
