@@ -1,5 +1,5 @@
 CREATE TABLE ciudadano(
-	id bigint PRIMARY KEY NOT NULL,
+	idCiudadano bigint PRIMARY KEY NOT NULL,
 	nombre VARCHAR(80),
 	apellidos VARCHAR(80),
 	email VARCHAR(80),
@@ -27,8 +27,8 @@ CREATE TABLE comentario(
 	texto varchar(200)
 );
 	
-	insert into ciudadano values (1, 'Ramon', 'Sobrino', 'sobrino@gmail.com', '2000/01/01', 'Oviedo', 
-	'España', '7171717170X', '123456', TRUE);
+		insert into ciudadano values (1, 'Ramon', 'Sobrino', 'sobrino@gmail.com', '2000/01/01', 'Oviedo', 
+		'España', '7171717170X', '123456', TRUE);
 	
 	insert into ciudadano values (2, 'Pablo', 'Rodriguez', 'rodriguez@gmail.com', '2000/01/01', 'Oviedo',
 	'España', '7171717171X', '123456', TRUE);
